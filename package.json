@@ -1,0 +1,27 @@
+{
+  "name": "zapier-agentmail",
+  "version": "1.0.0",
+  "description": "AgentMail integration for Zapier — API-first email accounts for AI agents.",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest --testTimeout 10000"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/work-flowers/zapier-agentmail.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/work-flowers/zapier-agentmail/issues"
+  },
+  "homepage": "https://github.com/work-flowers/zapier-agentmail#readme",
+  "dependencies": {
+    "zapier-platform-core": "18.1.0"
+  },
+  "devDependencies": {
+    "jest": "^30.3.0"
+  }
+}
